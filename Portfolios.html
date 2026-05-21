@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio - J. Redilla</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #121212;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: #1e1e1e;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #ff9800;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    nav a:hover { color: #fff; }
+    section {
+      display: none;
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+    section.active { display: block; }
+    .hero img {
+      width: 10px;   /* much smaller size */
+      height: 10px;  /* equal width & height */
+      border-radius: 5%;  /* circle */
+      border: 2px solid #ff9800;
+      object-fit: cover;   /* keeps proportions */
+    }
+    h1 { font-size: 28px; margin-top: 15px; }
+    h2 { color: #ff9800; margin-bottom: 20px; }
+    .stats { display:flex; justify-content:space-around; margin-top:20px; }
+    .stat { text-align:center; }
+    ul { list-style:none; padding:0; font-size:18px; }
+    footer {
+      background:#1e1e1e;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a onclick="showSection('home')">Home</a>
+      <a onclick="showSection('about')">About Me</a>
+      <a onclick="showSection('projects')">Projects</a>
+      <a onclick="showSection('hobbies')">Hobbies</a>
+      <a onclick="showSection('contact')">Contacts</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="active">
+    <img src="https://scontent.fceb1-2.fna.fbcdn.net/v/t39.30808-6/487868699_646598821488873_756899005452533341_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeH-dbfXbwKvGZGYTdFUcJ8mQE3OR0GoAnVATc5HQagCdTuG99_u91wZgMWCsZYFXY9oPo5J0jZWEGo4TjKg631L&_nc_ohc=yYNi1EQxHgwQ7kNvwGvDg9N&_nc_oc=Adq3NUJT5HIbJealrIUBs1dtoDO9gV6GZ5wNIQ717dqG-t0WbCownUl1gUtFeG0CQ_o&_nc_zt=23&_nc_ht=scontent.fceb1-2.fna&_nc_gid=oGZhLWnwdP0q88RQozZv8g&_nc_ss=7b2a8&oh=00_Af58Qd7wbMOd4Io-thgxfOdFGeoVfazv9CFcOM2_l-Ngiw&oe=6A13F7FF" alt="Profile Picture">
+    <h1>Hello, welcome to my Portfolio!</h1>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm just a BSIT student exploring how this following work web development, JavaScript, and other parts of BSIT.</p>
+    <div class="stats">
+      <div class="stat"><h3>20+</h3><p>Completed Projects</p></div>
+      <div class="stat"><h3>2</h3><p>Client Satisfaction</p></div>
+      <div class="stat"><h3>Months</h3><p>Experience</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <p>Portfolio Website, App Development, Hosting Solutions.</p>
+    
+
+  </section>
+
+  <!-- Hobbies -->
+  <section id="hobbies">
+    <h2>My Hobbies</h2>
+    <ul>
+      <li>🏀 Playing Basketball</li>
+      <li>🎮 Playing Online Games</li>
+      <li>🎬 Watching Anime</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>&copy; 2026 J. Redilla</p>
+    <p>📞 09560755776</p>
+    <p>✉️ jredilla@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>Made with ❤️ by J. Redilla</p>
+  </footer>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+    }
+  </script>
+</body>
+</html>
